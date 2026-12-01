@@ -11,8 +11,8 @@ on every run.
 import os
 
 TEXT = (
-    "I have 2,847 hours of floor time, one restraining order from a cat, "
-    "and a dock I always come home to. Swipe right \u2014 I never ghost, "
+    "After 2,847 hours chasing crumbs, the cat filed a restraining order "
+    "\u2014 but I come home to my dock. Swipe right \u2014 I never ghost, "
     "I just run out of battery."
 )
 
